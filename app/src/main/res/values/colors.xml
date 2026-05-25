@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="color_inicio">#6EB2ED</color>
+    <color name="color_final">#26B5D9</color>
+    <color name="color_inicio_splash">#131313</color>
+    <color name="color_final_splash">#4B4B4B</color>
+    <color name="color_iniciowhas">#3CB043</color>
+    <color name="color_finalwhas">#4CBD49</color>
+    <color name="color_iniciomail">#FF3131</color>
+    <color name="color_finalmail">#FF6666</color>
+    <color name="color_inicioweb">#FAE3B9</color>
+    <color name="color_finalweb">#FFE263</color>
+
+    <color name="fondo">#1A1D2E</color>
+    <color name="superficie">#242740</color>
+    <color name="acento">#7B8CFF</color>
+    <color name="texto_principal">#EAEAEA</color>
+    <color name="texto_secundario">#8A8FAD</color>
+    <color name="campo_fondo">#2E3250</color>
+    <color name="campo_borde">#3D4270</color>
+
+    <color name="nav_item_activo">@color/acento</color>
+</resources>

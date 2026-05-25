@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema base con ActionBar -->
+    <style name="Base.Theme.DoitApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    </style>
+
+    <!-- Tema de la app -->
+    <style name="Theme.DoitApp" parent="Base.Theme.DoitApp" />
+
+</resources>

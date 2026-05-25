@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    android:background="@drawable/card_background"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="4dp"
+    android:gravity="center_vertical"
+    android:elevation="2dp">
+
+    <TextView
+        android:id="@+id/txtPosicion"
+        android:layout_width="36dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="12dp"
+        android:text="🏆"
+        android:textSize="20sp"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/txtNombreMiembro"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Usuario"
+        android:textColor="@color/texto_principal"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/txtRachaMiembro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/card_background_campo"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="6dp"
+        android:text="🔥 0 días"
+        android:textColor="@color/acento"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+</LinearLayout>

@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    tools:context=".TerminosCondiciones">
+
+    <!-- Botón volver -->
+    <TextView
+        android:id="@+id/btnVolver"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:text="← Volver"
+        android:textColor="@color/acento"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/btnVolver"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="24dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="48dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="Términos y condiciones"
+                android:textColor="@color/texto_principal"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.02" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
+                android:text="Última actualización: mayo 2026"
+                android:textColor="@color/texto_secundario"
+                android:textSize="13sp" />
+
+            <!-- Sección 1 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="1. Aceptación de los términos"
+                android:textColor="@color/texto_principal"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:text="Al registrarte y utilizar Doit, aceptas estos términos y condiciones en su totalidad. Si no estás de acuerdo con alguno de ellos, no debes utilizar la aplicación."
+                android:textColor="@color/texto_secundario"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- Sección 2 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="2. Uso de la aplicación"
+                android:textColor="@color/texto_principal"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:text="Doit es una aplicación destinada a la gestión personal de hábitos y tareas semanales. El usuario se compromete a utilizar la aplicación de forma responsable y a no realizar ningún uso fraudulento de la misma."
+                android:textColor="@color/texto_secundario"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- Sección 3 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="3. Cuenta de usuario"
+                android:textColor="@color/texto_principal"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:text="Para utilizar Doit es necesario crear una cuenta con un nombre de usuario único y un correo electrónico válido. El usuario es responsable de mantener la confidencialidad de sus credenciales y de todas las acciones realizadas desde su cuenta."
+                android:textColor="@color/texto_secundario"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- Sección 4 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="4. Privacidad y datos"
+                android:textColor="@color/texto_principal"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:text="Los datos del usuario (nombre de usuario, correo electrónico y hábitos creados) se almacenan en Firebase Firestore, un servicio en la nube de Google. Estos datos se utilizan únicamente para el funcionamiento de la aplicación y no se comparten con terceros."
+                android:textColor="@color/texto_secundario"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- Sección 5 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="5. Grupos"
+                android:textColor="@color/texto_principal"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:text="Al unirse a un grupo, el nombre de usuario del usuario será visible para el resto de miembros de ese grupo. El usuario puede abandonar un grupo en cualquier momento desde la pantalla de detalle del grupo."
+                android:textColor="@color/texto_secundario"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- Sección 6 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="6. Notificaciones"
+                android:textColor="@color/texto_principal"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:text="La aplicación puede enviar notificaciones locales al dispositivo del usuario para recordarle sus hábitos. Estas notificaciones solo se envían si el usuario ha otorgado el permiso correspondiente y se generan únicamente a partir de los hábitos que el propio usuario ha creado."
+                android:textColor="@color/texto_secundario"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp" />
+
+            <!-- Sección 7 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="7. Contacto"
+                android:textColor="@color/texto_principal"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="24dp"
+                android:text="Para cualquier consulta relacionada con estos términos o con el funcionamiento de la aplicación, puedes contactar a través del apartado de soporte dentro de la app."
+                android:textColor="@color/texto_secundario"
+                android:textSize="14sp"
+                android:lineSpacingExtra="4dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
